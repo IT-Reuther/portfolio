@@ -77,7 +77,7 @@ const en: typeof de = {
     ],
   },
   projects: { title: 'Projects', empty: 'Selected work will appear here soon.' },
-  contact: { title: 'Contact', text: 'For enquiries and projects, write to me:', mail: 'info@it-reuther.de', copy: 'Copy address', copied: 'Copied' },
+  contact: { title: 'Contact', text: 'For enquiries and projects, write to me:', mail: 'd.reuther@it-reuther.de', copy: 'Copy address', copied: 'Copied' },
   footer: { legal: 'Legal notice', privacy: 'Privacy' },
 }
 
