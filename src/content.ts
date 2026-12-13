@@ -36,7 +36,7 @@ const de = {
     ],
   },
   projects: { title: 'Projekte', empty: 'Hier erscheinen demnächst ausgewählte Arbeiten.' },
-  contact: { title: 'Kontakt', text: 'Für Anfragen und Projekte schreib mir:', mail: 'info@it-reuther.de', copy: 'Adresse kopieren', copied: 'Kopiert' }, // TODO: Adresse prüfen
+  contact: { title: 'Kontakt', text: 'Für Anfragen und Projekte schreib mir:', mail: 'd.reuther@it-reuther.de', copy: 'Adresse kopieren', copied: 'Kopiert' }, // TODO: Adresse prüfen
   footer: { legal: 'Impressum', privacy: 'Datenschutz' },
 }
 
